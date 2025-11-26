@@ -89,3 +89,15 @@
 2025-11-26 17:18:19 | INFO | USER LOGGED OUT: shota@gmail.com | Name: Shota Rustaveli
 2025-11-26 17:18:39 | INFO | NEW USER REGISTERED: orbeliani@gmail.com | Name: Sulkhan Saba
 2025-11-26 17:18:55 | INFO | NEW USER REGISTERED: vazha@gmail.com | Name: Vazha Pshavela
+2025-11-26 17:54:09 | INFO | NEW USER REGISTERED: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 17:54:33 | INFO | NEW USER REGISTERED: orbeliani@gmail.com | Name: Sulkhan Saba
+2025-11-26 17:54:48 | INFO | NEW USER REGISTERED: vazha@gmail.com | Name: Vazha Pshavela
+2025-11-26 17:56:07 | INFO | SUCCESSFUL LOGIN: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 17:56:24 | INFO | PROFILE UPDATED: shota@gmail.com -> shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 17:56:27 | INFO | USER LOGGED OUT: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 17:56:40 | INFO | SUCCESSFUL LOGIN: orbeliani@gmail.com | Name: Sulkhan Saba
+2025-11-26 17:56:52 | INFO | PROFILE UPDATED: orbeliani@gmail.com -> orbeliani@gmail.com | Name: Sulkhan Saba
+2025-11-26 17:56:54 | INFO | USER LOGGED OUT: orbeliani@gmail.com | Name: Sulkhan Saba
+2025-11-26 17:57:12 | INFO | SUCCESSFUL LOGIN: vazha@gmail.com | Name: Vazha Pshavela
+2025-11-26 17:57:30 | INFO | PROFILE UPDATED: vazha@gmail.com -> vazha@gmail.com | Name: Vazha Pshavela
+2025-11-26 17:57:34 | INFO | USER LOGGED OUT: vazha@gmail.com | Name: Vazha Pshavela
