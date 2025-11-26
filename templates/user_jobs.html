@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block title %}{{ user.name }}'s Jobs - Job Board{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-8 mx-auto">
+        <div class="card mb-4">
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-2 text-center">
+                        <img src="{{ url_for('static', filename='uploads/' + user.profile_image) }}" 
+                             alt="Profile Picture" 
+                             class="img-fluid rounded-circle"
+                             style="width: 100px; height: 100px; object-fit: cover;">
+                    </div>
+                    <div class="col-md-10">
+                        <h3>{{ user.name }}</h3>
+                        <p><strong>Email:</strong> {{ user.email }}</p>
+                        <p><strong>Member since:</strong> {{ user.created_at.strftime('%Y-%m-%d') }}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <h3>Job Posts by {{ user.name }}</h3>
+            </div>
+            <div class="card-body">
+                {% if jobs %}
+                <div class="row">
+                    {% for job in jobs %}
+                    <div class="col-md-6 mb-3">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <span class="badge bg-primary mb-2">{{ job.category }}</span>
+                                <h5 class="card-title">{{ job.title }}</h5>
+                                <h6 class="card-subtitle mb-2 text-muted">{{ job.company }}</h6>
+                                <p class="card-text">{{ job.short_description }}</p>
+                                <p class="card-text">
+                                    <small class="text-muted">
+                                        <strong>Location:</strong> {{ job.location }}<br>
+                                        <strong>Salary:</strong> {{ job.salary_min }} - {{ job.salary_max }} {{ job.currency }}
+                                    </small>
+                                </p>
+                            </div>
+                            <div class="card-footer bg-white">
+                                <small class="text-muted">{{ job.created_at.strftime('%Y-%m-%d') }}</small>
+                                <a href="{{ url_for('job_detail', job_id=job.id) }}" class="btn btn-sm btn-primary float-end">Read More</a>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+                {% else %}
+                <p class="text-muted">This user hasn't posted any jobs yet.</p>
+                {% endif %}
+            </div>
+        </div>
+
+        <div class="mt-3">
+            <a href="{{ url_for('index') }}" class="btn btn-secondary">Back to Listings</a>
+        </div>
+    </div>
+</div>
+{% endblock %}

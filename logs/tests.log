@@ -1,0 +1,56 @@
+
+2025-11-26 16:55:56 | INFO | TEST: Cannot delete other user's job
+2025-11-26 16:55:56 | INFO | PASS: User blocked from deleting other user's job
+2025-11-26 16:55:56 | INFO | TEST: Cannot edit other user's job
+2025-11-26 16:55:57 | INFO | PASS: User blocked from editing other user's job
+2025-11-26 16:55:57 | INFO | TEST: User login
+2025-11-26 16:55:57 | INFO | PASS: Valid login successful
+2025-11-26 16:55:57 | INFO | PASS: Invalid login rejected
+2025-11-26 16:55:58 | INFO | TEST: Routes accessibility
+2025-11-26 16:55:58 | INFO | PASS: Home route accessible
+2025-11-26 16:55:58 | INFO | PASS: About route accessible
+2025-11-26 16:55:58 | INFO | PASS: Login route accessible
+2025-11-26 17:02:17 | INFO | TEST: Cannot delete other user's job
+2025-11-26 17:02:17 | INFO | PASS: User blocked from deleting other user's job
+2025-11-26 17:02:18 | INFO | TEST: Cannot edit other user's job
+2025-11-26 17:02:18 | INFO | PASS: User blocked from editing other user's job
+2025-11-26 17:02:18 | INFO | TEST: User login
+2025-11-26 17:02:18 | INFO | PASS: Valid login successful
+2025-11-26 17:02:18 | INFO | PASS: Invalid login rejected
+2025-11-26 17:02:19 | INFO | TEST: Routes accessibility
+2025-11-26 17:02:19 | INFO | PASS: Home route accessible
+2025-11-26 17:02:19 | INFO | PASS: About route accessible
+2025-11-26 17:02:19 | INFO | PASS: Login route accessible
+2025-11-26 17:09:38 | INFO | TEST: Cannot delete other user's job
+2025-11-26 17:09:38 | INFO | PASS: User blocked from deleting other user's job
+2025-11-26 17:09:39 | INFO | TEST: Cannot edit other user's job
+2025-11-26 17:09:39 | INFO | PASS: User blocked from editing other user's job
+2025-11-26 17:09:39 | INFO | TEST: User login
+2025-11-26 17:09:39 | INFO | PASS: Valid login successful
+2025-11-26 17:09:39 | INFO | PASS: Invalid login rejected
+2025-11-26 17:09:40 | INFO | TEST: Routes accessibility
+2025-11-26 17:09:40 | INFO | PASS: Home route accessible
+2025-11-26 17:09:40 | INFO | PASS: About route accessible
+2025-11-26 17:09:40 | INFO | PASS: Login route accessible
+2025-11-26 17:09:58 | INFO | TEST: Cannot delete other user's job
+2025-11-26 17:09:58 | INFO | PASS: User blocked from deleting other user's job
+2025-11-26 17:09:58 | INFO | TEST: Cannot edit other user's job
+2025-11-26 17:09:59 | INFO | PASS: User blocked from editing other user's job
+2025-11-26 17:09:59 | INFO | TEST: User login
+2025-11-26 17:09:59 | INFO | PASS: Valid login successful
+2025-11-26 17:09:59 | INFO | PASS: Invalid login rejected
+2025-11-26 17:10:00 | INFO | TEST: Routes accessibility
+2025-11-26 17:10:00 | INFO | PASS: Home route accessible
+2025-11-26 17:10:00 | INFO | PASS: About route accessible
+2025-11-26 17:10:00 | INFO | PASS: Login route accessible
+2025-11-26 17:16:42 | INFO | TEST: Cannot delete other user's job
+2025-11-26 17:16:42 | INFO | PASS: User blocked from deleting other user's job
+2025-11-26 17:16:43 | INFO | TEST: Cannot edit other user's job
+2025-11-26 17:16:43 | INFO | PASS: User blocked from editing other user's job
+2025-11-26 17:16:43 | INFO | TEST: User login
+2025-11-26 17:16:43 | INFO | PASS: Valid login successful
+2025-11-26 17:16:43 | INFO | PASS: Invalid login rejected
+2025-11-26 17:16:44 | INFO | TEST: Routes accessibility
+2025-11-26 17:16:44 | INFO | PASS: Home route accessible
+2025-11-26 17:16:44 | INFO | PASS: About route accessible
+2025-11-26 17:16:44 | INFO | PASS: Login route accessible

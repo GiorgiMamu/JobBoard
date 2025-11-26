@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+
+{% block title %}Job Listings - Job Board{% endblock %}
+
+{% block content %}
+<div class="row mb-4">
+    <div class="col">
+        <h1>Job Listings</h1>
+    </div>
+</div>
+
+<div class="row mb-4">
+    <div class="col">
+        <div class="btn-group" role="group">
+            <a href="{{ url_for('index') }}" class="btn btn-outline-primary {% if not selected_category %}active{% endif %}">All</a>
+            {% for cat in categories %}
+            <a href="{{ url_for('index', category=cat) }}" class="btn btn-outline-primary {% if selected_category == cat %}active{% endif %}">{{ cat }}</a>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<div class="row">
+    {% for job in jobs.items %}
+    <div class="col-md-4 mb-4">
+        <div class="card h-100">
+            <div class="card-body">
+                <span class="badge bg-primary mb-2">{{ job.category }}</span>
+                <h5 class="card-title">{{ job.title }}</h5>
+                <h6 class="card-subtitle mb-2 text-muted">{{ job.company }}</h6>
+                <p class="card-text">{{ job.short_description }}</p>
+                <p class="card-text">
+                    <small class="text-muted">
+                        <strong>Location:</strong> {{ job.location }}<br>
+                        <strong>Salary:</strong> {{ job.salary_min|round|int }} - {{ job.salary_max|round|int }} {{ job.currency }}
+                    </small>
+                </p>
+            </div>
+            <div class="card-footer bg-white">
+                <a href="{{ url_for('user_jobs', user_id=job.author_id) }}" class="text-decoration-none">
+                    <small>By {{ job.user.name }}</small>
+                </a>
+                <small class="text-muted float-end">{{ job.created_at.strftime('%Y-%m-%d') }}</small>
+                <div class="mt-2">
+                    <a href="{{ url_for('job_detail', job_id=job.id) }}" class="btn btn-sm btn-primary">Read More</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+
+{% if jobs.pages > 1 %}
+<nav>
+    <ul class="pagination justify-content-center">
+        {% if jobs.has_prev %}
+        <li class="page-item">
+            <a class="page-link" href="{{ url_for('index', page=jobs.prev_num, category=selected_category) }}">Previous</a>
+        </li>
+        {% endif %}
+
+        {% for page_num in jobs.iter_pages(left_edge=1, right_edge=1, left_current=1, right_current=2) %}
+            {% if page_num %}
+                <li class="page-item {% if page_num == jobs.page %}active{% endif %}">
+                    <a class="page-link" href="{{ url_for('index', page=page_num, category=selected_category) }}">{{ page_num }}</a>
+                </li>
+            {% else %}
+                <li class="page-item disabled"><span class="page-link">...</span></li>
+            {% endif %}
+        {% endfor %}
+
+        {% if jobs.has_next %}
+        <li class="page-item">
+            <a class="page-link" href="{{ url_for('index', page=jobs.next_num, category=selected_category) }}">Next</a>
+        </li>
+        {% endif %}
+    </ul>
+</nav>
+{% endif %}
+
+{% if not jobs.items %}
+<div class="alert alert-info">No jobs found in this category.</div>
+{% endif %}
+{% endblock %}

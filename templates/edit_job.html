@@ -1,0 +1,108 @@
+{% extends "base.html" %}
+
+{% block title %}Edit Job - Job Board{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="card">
+            <div class="card-header">
+                <h3>Edit Job</h3>
+            </div>
+            <div class="card-body">
+                <form method="POST" action="">
+                    {{ form.hidden_tag() }}
+                    
+                    <div class="mb-3">
+                        {{ form.title.label(class="form-label") }}
+                        {{ form.title(class="form-control" + (" is-invalid" if form.title.errors else "")) }}
+                        {% if form.title.errors %}
+                            <div class="invalid-feedback">
+                                {% for error in form.title.errors %}{{ error }}{% endfor %}
+                            </div>
+                        {% endif %}
+                    </div>
+
+                    <div class="mb-3">
+                        {{ form.company.label(class="form-label") }}
+                        {{ form.company(class="form-control" + (" is-invalid" if form.company.errors else "")) }}
+                        {% if form.company.errors %}
+                            <div class="invalid-feedback">
+                                {% for error in form.company.errors %}{{ error }}{% endfor %}
+                            </div>
+                        {% endif %}
+                    </div>
+
+                    <div class="mb-3">
+                        {{ form.short_description.label(class="form-label") }}
+                        {{ form.short_description(class="form-control" + (" is-invalid" if form.short_description.errors else "")) }}
+                        {% if form.short_description.errors %}
+                            <div class="invalid-feedback">
+                                {% for error in form.short_description.errors %}{{ error }}{% endfor %}
+                            </div>
+                        {% endif %}
+                    </div>
+
+                    <div class="mb-3">
+                        {{ form.long_description.label(class="form-label") }}
+                        {{ form.long_description(class="form-control", rows="6" + (" is-invalid" if form.long_description.errors else "")) }}
+                        {% if form.long_description.errors %}
+                            <div class="invalid-feedback">
+                                {% for error in form.long_description.errors %}{{ error }}{% endfor %}
+                            </div>
+                        {% endif %}
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-4 mb-3">
+                            {{ form.salary_min.label(class="form-label") }}
+                            {{ form.salary_min(class="form-control" + (" is-invalid" if form.salary_min.errors else "")) }}
+                            {% if form.salary_min.errors %}
+                                <div class="invalid-feedback">
+                                    {% for error in form.salary_min.errors %}{{ error }}{% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+
+                        <div class="col-md-4 mb-3">
+                            {{ form.salary_max.label(class="form-label") }}
+                            {{ form.salary_max(class="form-control" + (" is-invalid" if form.salary_max.errors else "")) }}
+                            {% if form.salary_max.errors %}
+                                <div class="invalid-feedback">
+                                    {% for error in form.salary_max.errors %}{{ error }}{% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+
+                        <div class="col-md-4 mb-3">
+                            {{ form.currency.label(class="form-label") }}
+                            {{ form.currency(class="form-select") }}
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            {{ form.location.label(class="form-label") }}
+                            {{ form.location(class="form-control" + (" is-invalid" if form.location.errors else "")) }}
+                            {% if form.location.errors %}
+                                <div class="invalid-feedback">
+                                    {% for error in form.location.errors %}{{ error }}{% endfor %}
+                                </div>
+                            {% endif %}
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            {{ form.category.label(class="form-label") }}
+                            {{ form.category(class="form-select") }}
+                        </div>
+                    </div>
+
+                    <div class="d-grid">
+                        {{ form.submit(class="btn btn-primary btn-lg", value="Update Job") }}
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

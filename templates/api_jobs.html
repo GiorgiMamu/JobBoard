@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+
+{% block title %}External Jobs - Job Board{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-10 mx-auto">
+        <div class="card">
+            <div class="card-header">
+                <h3>External Job Listings</h3>
+                <p class="mb-0 text-muted">Search jobs from external sources</p>
+            </div>
+            <div class="card-body">
+                <form method="GET" action="{{ url_for('api_external_jobs') }}">
+                    <div class="row">
+                        <div class="col-md-5 mb-2">
+                            <label class="form-label">Search Keywords</label>
+                            <input type="text" name="search" class="form-control"
+                                   value="{{ request.args.get('search', 'developer') }}"
+                                   placeholder="e.g., developer, designer, manager">
+                        </div>
+                        <div class="col-md-5 mb-2">
+                            <label class="form-label">Location</label>
+                            <select name="location" class="form-select">
+                                <option value="us" {% if request.args.get('location') == 'us' %}selected{% endif %}>United States</option>
+                                <option value="gb" {% if request.args.get('location') == 'gb' %}selected{% endif %}>United Kingdom</option>
+                                <option value="de" {% if request.args.get('location') == 'de' %}selected{% endif %}>Germany</option>
+                                <option value="ca" {% if request.args.get('location') == 'ca' %}selected{% endif %}>Canada</option>
+                                <option value="au" {% if request.args.get('location') == 'au' %}selected{% endif %}>Australia</option>
+                            </select>
+                        </div>
+                        <div class="col-md-2 mb-2">
+                            <label class="form-label">&nbsp;</label>
+                            <button type="submit" class="btn btn-primary w-100">Search</button>
+                        </div>
+                    </div>
+                </form>
+
+                {% if error %}
+                <div class="alert alert-danger mt-4">
+                    <strong>Error:</strong> {{ error }}
+                </div>
+                {% endif %}
+
+                {% if jobs %}
+                <div class="mt-4">
+                    <h5 class="mb-3">Found {{ jobs|length }} jobs for "{{ search_term }}"</h5>
+                    {% for job in jobs %}
+                    <div class="card mb-3">
+                        <div class="card-body">
+                            <h5 class="card-title">{{ job.title }}</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">{{ job.company }}</h6>
+                            <p class="mb-1">
+                                <strong>Location:</strong> {{ job.location }}
+                                {% if job.salary_min != 'N/A' and job.salary_max != 'N/A' %}
+                                <br><strong>Salary:</strong> ${{ job.salary_min|round|int }} - ${{ job.salary_max|round|int }}
+                                {% endif %}
+                            </p>
+                            <p class="card-text">{{ job.description }}</p>
+                            {% if job.url != '#' %}
+                            <a href="{{ job.url }}" target="_blank" class="btn btn-sm btn-primary">View Job</a>
+                            {% endif %}
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+                {% elif request.args.get('search') %}
+                <div class="alert alert-info mt-4">
+                    No jobs found. Try different search terms.
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

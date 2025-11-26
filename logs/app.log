@@ -1,0 +1,91 @@
+
+2025-11-26 16:08:17 | INFO | NEW USER REGISTERED: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:08:24 | WARNING | FAILED LOGIN ATTEMPT: gela@gmail.com | Invalid credentials
+2025-11-26 16:08:32 | WARNING | FAILED LOGIN ATTEMPT: shota@gmail.com | Invalid credentials
+2025-11-26 16:08:36 | INFO | SUCCESSFUL LOGIN: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:08:38 | INFO | USER LOGGED OUT: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:09:25 | INFO | NEW USER REGISTERED: orbeliani@gmail.com | Name: SulkhanSaba
+2025-11-26 16:10:12 | INFO | NEW USER REGISTERED: vazha@gmail.com | Name: VazhaPshavela
+2025-11-26 16:10:21 | INFO | SUCCESSFUL LOGIN: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:10:55 | INFO | USER LOGGED OUT: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:11:02 | INFO | External Jobs API: Successfully fetched 10 jobs for 'developer'
+2025-11-26 16:11:27 | INFO | SUCCESSFUL LOGIN: orbeliani@gmail.com | Name: SulkhanSaba
+2025-11-26 16:20:46 | INFO | JOB ADDED: 'copywriter' | Company: saba company | Category: Marketing | By: orbeliani@gmail.com
+2025-11-26 16:23:30 | INFO | JOB UPDATED: 'copywriter' -> 'copywriter' | Company: saba company | By: orbeliani@gmail.com
+2025-11-26 16:23:40 | INFO | JOB DELETED: 'copywriter' | Company: saba company | By: orbeliani@gmail.com
+2025-11-26 16:24:19 | INFO | USER LOGGED OUT: orbeliani@gmail.com | Name: SulkhanSaba
+2025-11-26 16:24:30 | WARNING | FAILED LOGIN ATTEMPT: shota@gmail.com | Invalid credentials
+2025-11-26 16:24:33 | INFO | SUCCESSFUL LOGIN: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:33:52 | ERROR | SERVER ERROR 500: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-11-26 16:34:44 | ERROR | SERVER ERROR 500: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-11-26 16:34:46 | ERROR | SERVER ERROR 500: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-11-26 16:34:48 | ERROR | SERVER ERROR 500: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-11-26 16:34:51 | ERROR | SERVER ERROR 500: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-11-26 16:34:52 | ERROR | SERVER ERROR 500: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-11-26 16:34:55 | ERROR | SERVER ERROR 500: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-11-26 16:34:56 | ERROR | SERVER ERROR 500: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-11-26 16:38:01 | INFO | USER LOGGED OUT: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:38:09 | WARNING | FAILED LOGIN ATTEMPT: gi@gmail.com | Invalid credentials
+2025-11-26 16:38:19 | INFO | SUCCESSFUL LOGIN: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:40:09 | INFO | PROFILE UPDATED: shota@gmail.com -> shota@gmail.com | Name: Shota Rustavel
+2025-11-26 16:40:26 | INFO | PROFILE UPDATED: shota@gmail.com -> shota@gmil.com | Name: Shota Rustaveli
+2025-11-26 16:40:43 | INFO | PROFILE UPDATED: shota@gmil.com -> shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:41:14 | INFO | PASSWORD CHANGED: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:41:16 | INFO | USER LOGGED OUT: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:41:25 | WARNING | FAILED LOGIN ATTEMPT: shota@gmail.com | Invalid credentials
+2025-11-26 16:41:28 | INFO | SUCCESSFUL LOGIN: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:41:41 | INFO | PASSWORD CHANGED: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:42:05 | INFO | USER LOGGED OUT: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 16:42:16 | INFO | SUCCESSFUL LOGIN: orbeliani@gmail.com | Name: SulkhanSaba
+2025-11-26 16:42:27 | INFO | PROFILE UPDATED: orbeliani@gmail.com -> orbeliani@gmail.com | Name: SulkhanSaba
+2025-11-26 16:42:29 | INFO | USER LOGGED OUT: orbeliani@gmail.com | Name: SulkhanSaba
+2025-11-26 16:43:00 | INFO | SUCCESSFUL LOGIN: vazha@gmail.com | Name: VazhaPshavela
+2025-11-26 16:43:13 | INFO | PROFILE UPDATED: vazha@gmail.com -> vazha@gmail.com | Name: VazhaPshavela
+2025-11-26 16:45:31 | INFO | External Jobs API: Successfully fetched 10 jobs for 'developer'
+2025-11-26 16:55:56 | INFO | SUCCESSFUL LOGIN: other@test.com | Name: Other User
+2025-11-26 16:55:56 | INFO | USER LOGGED OUT: other@test.com | Name: Other User
+2025-11-26 16:55:57 | INFO | SUCCESSFUL LOGIN: other@test.com | Name: Other User
+2025-11-26 16:55:57 | INFO | USER LOGGED OUT: other@test.com | Name: Other User
+2025-11-26 16:55:57 | INFO | SUCCESSFUL LOGIN: test@test.com | Name: Test User
+2025-11-26 16:55:57 | INFO | USER LOGGED OUT: test@test.com | Name: Test User
+2025-11-26 16:55:57 | WARNING | FAILED LOGIN ATTEMPT: test@test.com | Invalid credentials
+2025-11-26 17:00:21 | INFO | NEW USER REGISTERED: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 17:00:39 | INFO | NEW USER REGISTERED: orbeliani@gmail.com | Name: Sulkhan Saba
+2025-11-26 17:00:54 | INFO | NEW USER REGISTERED: vazha@gmail.com | Name: Vazha Pshavela
+2025-11-26 17:02:17 | INFO | SUCCESSFUL LOGIN: other@test.com | Name: Other User
+2025-11-26 17:02:17 | INFO | USER LOGGED OUT: other@test.com | Name: Other User
+2025-11-26 17:02:18 | INFO | SUCCESSFUL LOGIN: other@test.com | Name: Other User
+2025-11-26 17:02:18 | INFO | USER LOGGED OUT: other@test.com | Name: Other User
+2025-11-26 17:02:18 | INFO | SUCCESSFUL LOGIN: test@test.com | Name: Test User
+2025-11-26 17:02:18 | INFO | USER LOGGED OUT: test@test.com | Name: Test User
+2025-11-26 17:02:18 | WARNING | FAILED LOGIN ATTEMPT: test@test.com | Invalid credentials
+2025-11-26 17:08:13 | INFO | NEW USER REGISTERED: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 17:09:07 | INFO | SUCCESSFUL LOGIN: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 17:09:30 | INFO | JOB ADDED: 'fghjk' | Company: my company | Category: IT | By: shota@gmail.com
+2025-11-26 17:09:38 | INFO | SUCCESSFUL LOGIN: other@test.com | Name: Other User
+2025-11-26 17:09:38 | INFO | USER LOGGED OUT: other@test.com | Name: Other User
+2025-11-26 17:09:39 | INFO | SUCCESSFUL LOGIN: other@test.com | Name: Other User
+2025-11-26 17:09:39 | INFO | USER LOGGED OUT: other@test.com | Name: Other User
+2025-11-26 17:09:39 | INFO | SUCCESSFUL LOGIN: test@test.com | Name: Test User
+2025-11-26 17:09:39 | INFO | USER LOGGED OUT: test@test.com | Name: Test User
+2025-11-26 17:09:39 | WARNING | FAILED LOGIN ATTEMPT: test@test.com | Invalid credentials
+2025-11-26 17:09:58 | INFO | SUCCESSFUL LOGIN: other@test.com | Name: Other User
+2025-11-26 17:09:58 | INFO | USER LOGGED OUT: other@test.com | Name: Other User
+2025-11-26 17:09:59 | INFO | SUCCESSFUL LOGIN: other@test.com | Name: Other User
+2025-11-26 17:09:59 | INFO | USER LOGGED OUT: other@test.com | Name: Other User
+2025-11-26 17:09:59 | INFO | SUCCESSFUL LOGIN: test@test.com | Name: Test User
+2025-11-26 17:09:59 | INFO | USER LOGGED OUT: test@test.com | Name: Test User
+2025-11-26 17:09:59 | WARNING | FAILED LOGIN ATTEMPT: test@test.com | Invalid credentials
+2025-11-26 17:16:13 | INFO | NEW USER REGISTERED: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 17:16:34 | INFO | JOB ADDED: 'jdslnakds' | Company: my company | Category: IT | By: shota@gmail.com
+2025-11-26 17:16:42 | INFO | SUCCESSFUL LOGIN: other@test.com | Name: Other User
+2025-11-26 17:16:42 | INFO | USER LOGGED OUT: other@test.com | Name: Other User
+2025-11-26 17:16:43 | INFO | SUCCESSFUL LOGIN: other@test.com | Name: Other User
+2025-11-26 17:16:43 | INFO | USER LOGGED OUT: other@test.com | Name: Other User
+2025-11-26 17:16:43 | INFO | SUCCESSFUL LOGIN: test@test.com | Name: Test User
+2025-11-26 17:16:43 | INFO | USER LOGGED OUT: test@test.com | Name: Test User
+2025-11-26 17:16:43 | WARNING | FAILED LOGIN ATTEMPT: test@test.com | Invalid credentials
+2025-11-26 17:18:13 | INFO | NEW USER REGISTERED: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 17:18:19 | INFO | USER LOGGED OUT: shota@gmail.com | Name: Shota Rustaveli
+2025-11-26 17:18:39 | INFO | NEW USER REGISTERED: orbeliani@gmail.com | Name: Sulkhan Saba
+2025-11-26 17:18:55 | INFO | NEW USER REGISTERED: vazha@gmail.com | Name: Vazha Pshavela
